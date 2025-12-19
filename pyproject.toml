@@ -1,0 +1,38 @@
+[project]
+name = "iso-proj"
+version = "0.1.0"
+description = "RAG-система для дисциплин 'Исследование операций в экономике' и 'Математическое и компьютерное моделирование социально-экономических процессов'"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-google-genai>=2.0.0",
+    "langchain-community>=0.3.0",
+    "langchain-huggingface>=0.1.0",
+    "langgraph>=0.2.0",
+    "chromadb>=0.5.0",
+    "sentence-transformers>=3.0.0",
+    "pypdf>=4.0.0",
+    "python-pptx>=1.0.0",
+    "python-docx>=1.1.0",
+    "unstructured>=0.15.0",
+    "streamlit>=1.38.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "langchain-chroma>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "black>=24.0.0", "ruff>=0.6.0"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
